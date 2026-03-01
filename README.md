@@ -85,21 +85,6 @@ https://github.com/levi-vargas24/Proyecto_Juego_Serpiente
 
 ---
 
-## Evidencia de Funcionamiento
-
-*(Aquí puedes agregar capturas del juego en ejecución)*
-
----
-
-## Posibles Mejoras Futuras
-
-- Agregar sonidos.
-- Implementar sistema de guardado de puntajes.
-- Añadir obstáculos en el mapa.
-- Incorporar modo multijugador.
-
----
-
 ## Autor
 
 Levi Vargas  
